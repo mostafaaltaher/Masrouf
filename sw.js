@@ -1,1 +1,1 @@
-self.onfetch=()=>{}
+self.addEventListener('fetch',function(e){});
